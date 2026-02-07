@@ -1,0 +1,26 @@
+{
+  "foods": {
+    "Chicken Breast": { "calories": 110, "protein": 23.09, "fat": 1.24, "carbs": 0 },
+    "Salmon Fillet": { "calories": 208, "protein": 20.42, "fat": 13.42, "carbs": 0.0 },
+    "Eggs": { "calories": 143, "protein": 12.5, "fat": 9.9, "carbs": 0.7 },
+    "Tofu": { "calories": 144, "protein": 17.27, "fat": 8.72, "carbs": 2.78 },
+    "Jasmine Rice": { "calories": 329, "protein": 6.42, "fat": 0.59, "carbs": 72.03 },
+    "Brown Rice": { "calories": 367, "protein": 7.57, "fat": 3.19, "carbs": 76.22 },
+    "Sweet Potatoes": { "calories": 86, "protein": 1.57, "fat": 0.05, "carbs": 20.12 },
+    "Whole Wheat Bread": { "calories": 252, "protein": 12.5, "fat": 3.5, "carbs": 42.7 },
+    "Cai Xin": { "calories": 22, "protein": 3, "fat": 0.5, "carbs": 2.85 },
+    "Broccoli": { "calories": 34, "protein": 2.82, "fat": 0.37, "carbs": 6.64 },
+    "Spinach": { "calories": 23, "protein": 2.86, "fat": 0.39, "carbs": 3.63 },
+    "Tomatoes": { "calories": 18, "protein": 0.88, "fat": 0.2, "carbs": 3.92 },
+    "Bananas": { "calories": 89, "protein": 1.09, "fat": 0.33, "carbs": 22.84 },
+    "Apples": { "calories": 52, "protein": 0.26, "fat": 0.17, "carbs": 13.81 },
+    "Papaya": { "calories": 42.76, "protein": 0.48, "fat": 0.28, "carbs": 11.03 },
+    "Olive Oil": { "calories": 884, "protein": 0, "fat": 100, "carbs": 0 },
+    "Peanut Butter": { "calories": 593, "protein": 25, "fat": 50, "carbs": 21 }
+  },
+  "user_archetypes": {
+    "weight_loss": { "description": "This user's primary goal is to reduce their overall body weight." },
+    "muscle_gain": { "description": "This user's primary goal is to increase their muscle mass and strength." },
+    "maintain_and_tone": { "description": "This user's primary goal is to maintain their current weight while improving muscle definition." }
+  }
+}

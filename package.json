@@ -1,0 +1,11 @@
+{
+  "name": "ai-health-architect",
+  "version": "1.0.0",
+  "description": "AI-powered meal and workout planner.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

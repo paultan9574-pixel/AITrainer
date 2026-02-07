@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Health Architect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <!-- Landing Page -->
+        <div id="landing-page">
+            <div class="hero-section">
+                <h1>The Blueprint for Your Best Self.</h1>
+                <p>Our AI analyzes your unique health data to create a personalized, actionable plan for lasting vitality.</p>
+                <button id="start-quiz-btn">Create My Blueprint</button>
+            </div>
+        </div>
+
+        <!-- Onboarding Quiz -->
+        <div id="quiz" class="quiz-container" style="display: none;">
+            <!-- Step 1: Goal -->
+            <div class="quiz-step active" data-step="1">
+                <h2>What is Your Primary Goal?</h2>
+                <div class="options">
+                    <div class="option" data-value="Weight Loss">Weight Loss</div>
+                    <div class="option" data-value="Muscle Gain">Muscle Gain</div>
+                    <div class="option" data-value="Improve Endurance">Improve Endurance</div>
+                </div>
+            </div>
+            <!-- Other steps will be added here -->
+            <div class="quiz-navigation">
+                <button id="nextBtn">Start</button>
+            </div>
+        </div>
+
+        <!-- Calendar Dashboard -->
+        <div id="dashboard" class="dashboard-container" style="display: none;">
+            <h2>Your 30-Day Blueprint</h2>
+            <div class="calendar-header">
+                <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+            </div>
+            <div class="calendar-grid"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
